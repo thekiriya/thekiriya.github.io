@@ -1,91 +1,46 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Jennifer Philemon's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
-
+# Jennifer Philemon
+SWE Student @ BYU-I
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-<!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
+<a href="jenniferkphilemon@gmail.com">you@example.com</a>
+| <a href="https://github.com/yourusername">GitHub</a>
+| <a href="https://www.linkedin.com/in/jennifer-philemon-216bb1251/">LinkedIn</a>
+<!-- | <a href="https://thekiriya.github.io/resume.pdf">Download PDF</a> -->
 </div>
 
 
-## Currently
+## Skills
 
-Standing on the shoulders of giants
+### Programming Languages
 
-### Specialized in
+- **Python** — data science, automation, RAG model, ML pipelines
+- **C#** —  backend services,
+- **JavaScript / TypeScript** — web front-ends, Node.js, interactive visualizations
+- **Rust** — systems programming, performance-critical code, CLI tools
+- **SQL** — relational databases, query optimization
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+### Machine Learning & Data Science
 
+- Supervised and unsupervised learning, model evaluation, and tuning
+- Deep learning (PyTorch, TensorFlow), NLP, and computer vision
+- Data wrangling and analysis (pandas, NumPy, scikit-learn)
+- Statistical modeling, experimentation, and visualization
+- MLOps: model deployment, monitoring, and reproducibility
 
-### Research interests
+### Full-Stack Development
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+- Front-end: HTML, CSS, JavaScript/TypeScript, React
+- Back-end: Node.js, Python (Flask/FastAPI), C# (ASP.NET)
+- Databases: PostgreSQL, MySQL, SQLite, MongoDB
+- REST APIs, authentication, and cloud deployment (AWS, Azure, Docker)
+- Git/GitHub workflows, CI/CD, and testing
 
+### Other
 
-## Education
+- Scientific computing and numerical methods
+- Technical writing and reproducible research
+- Version control and collaborative development
 
-`1654-1660`
-__The King's School, Grantham.__
-
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
-
-
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
